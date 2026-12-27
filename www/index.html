@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Call & Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2>Smart Call App</h2>
+    <button id="openSettingsBtn" type="button">Permission Settings</button>
+  </header>
+
+  <main>
+    <div class="call-controls">
+      <button id="audioCallBtn" type="button">Audio Call</button>
+      <button id="videoCallBtn" type="button">Video Call</button>
+      <button id="voiceMsgBtn" type="button">Voice Message</button>
+    </div>
+
+    <div id="callStage" class="call-stage">
+      <video id="localVideo" autoplay muted playsinline></video>
+      <video id="remoteVideo" autoplay playsinline></video>
+    </div>
+
+    <div id="messages" class="messages"></div>
+
+    <form id="msgForm" class="input-bar">
+      <input id="msgInput" type="text" placeholder="মেসেজ লিখুন..." autocomplete="off" />
+      <button type="submit">পাঠান</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
